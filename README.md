@@ -4,7 +4,7 @@
 
 I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
 
-[Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Contact](https://ppsudipta.github.io/#contact)
+[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Contact](https://ppsudipta.github.io/#contact)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-dark.png">
@@ -17,9 +17,10 @@ I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD.
 | Engineering case | What you can inspect |
 | --- | --- |
 | [SentinelOps — AIOps incident intelligence](https://github.com/ppsudipta/sentinelops) | Multivariate anomaly detection, dependency-aware incident ranking and human-approved Kubernetes remediation; synthetic evaluation and local reference implementation. [Portfolio](https://ppsudipta.github.io/#projects) |
+| [Amazon EKS delivery platform](https://github.com/ppsudipta/aws-eks-platform) | Private endpoint policy, independent blue and green deployments, and reversible traffic switching. [Mocked AWS and local Kubernetes checks](https://github.com/ppsudipta/aws-eks-platform/actions/workflows/verify.yml) |
 | [Platform engineering](https://github.com/ppsudipta/platform-engineering) | Python service, versioned ML artifact, evaluation gate, container and Kubernetes configurations, GitOps and Prometheus/Grafana. [Original security review](https://github.com/ppsudipta/ppsudipta.github.io/pull/19). |
 | [AIOps incident triage](https://github.com/ppsudipta/aiops-incident-triage) | Offline log classification, ranked evidence, input bounds and human-reviewed checks. Optional AWS Lambda/Bedrock configuration; no cloud deployment or paid inference claimed. [Try the browser demo](https://ppsudipta.github.io/#aiops-lab) |
-| [Release reliability gate](https://github.com/ppsudipta/release-reliability) | Python and real loopback HTTP requests: evaluate a healthy release, reject a synthetic regression, verify recovery. [CI runs](https://github.com/ppsudipta/release-reliability/actions/workflows/release-reliability-tests.yml) |
+| [Release reliability gate](https://github.com/ppsudipta/release-reliability) | Python and real loopback HTTP requests: evaluate a healthy release, reject a synthetic regression, verify recovery. [18-second rollback video](https://github.com/ppsudipta/release-reliability/releases/download/v0.1.0/walkthrough.mp4) |
 
 **One experiment, three decisions.** The release gate deliberately injects failures into an otherwise-ready candidate:
 
