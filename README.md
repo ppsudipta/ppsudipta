@@ -16,10 +16,10 @@ I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD.
 
 | Engineering case | What you can inspect |
 | --- | --- |
-| [Release reliability gate](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/06-release-reliability-lab) | Python and real loopback HTTP requests: evaluate a healthy release, reject a synthetic regression, verify recovery. [CI runs](https://github.com/ppsudipta/ppsudipta.github.io/actions/workflows/release-reliability-tests.yml) |
-| [SentinelOps — AIOps incident intelligence](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/08-sentinelops) | Multivariate anomaly detection, dependency-aware incident ranking and human-approved Kubernetes remediation; synthetic evaluation and local reference implementation. [Portfolio](https://ppsudipta.github.io/#projects) |
-| [AIOps incident triage](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/05-aiops-incident-triage) | Offline log classification, ranked evidence, input bounds and human-reviewed checks. Optional AWS Lambda/Bedrock configuration; no cloud deployment or paid inference claimed. [Try the browser demo](https://ppsudipta.github.io/#aiops-lab) |
-| [Local DevSecOps platform — implementation and review](https://github.com/ppsudipta/ppsudipta.github.io/pull/19) | Python service, versioned ML artifact, evaluation gate, container and Kubernetes configurations, GitOps and Prometheus/Grafana. Review includes CI security findings; it is not a production deployment. |
+| [SentinelOps — AIOps incident intelligence](https://github.com/ppsudipta/sentinelops) | Multivariate anomaly detection, dependency-aware incident ranking and human-approved Kubernetes remediation; synthetic evaluation and local reference implementation. [Portfolio](https://ppsudipta.github.io/#projects) |
+| [Platform engineering](https://github.com/ppsudipta/platform-engineering) | Python service, versioned ML artifact, evaluation gate, container and Kubernetes configurations, GitOps and Prometheus/Grafana. [Original security review](https://github.com/ppsudipta/ppsudipta.github.io/pull/19). |
+| [AIOps incident triage](https://github.com/ppsudipta/aiops-incident-triage) | Offline log classification, ranked evidence, input bounds and human-reviewed checks. Optional AWS Lambda/Bedrock configuration; no cloud deployment or paid inference claimed. [Try the browser demo](https://ppsudipta.github.io/#aiops-lab) |
+| [Release reliability gate](https://github.com/ppsudipta/release-reliability) | Python and real loopback HTTP requests: evaluate a healthy release, reject a synthetic regression, verify recovery. [CI runs](https://github.com/ppsudipta/release-reliability/actions/workflows/release-reliability-tests.yml) |
 
 **One experiment, three decisions.** The release gate deliberately injects failures into an otherwise-ready candidate:
 
