@@ -1,6 +1,6 @@
 # Sudipta Patra
 
-**DevOps Engineer · Platform Engineering · Cloud Infrastructure · Reliability & AIOps**
+**Senior DevOps Engineer · Platform Engineering · Cloud Infrastructure · Reliability & AIOps**
 
 I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
 
@@ -17,6 +17,7 @@ I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD.
 | Engineering case | What you can inspect |
 | --- | --- |
 | [Release reliability gate](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/06-release-reliability-lab) | Python and real loopback HTTP requests: evaluate a healthy release, reject a synthetic regression, verify recovery. [CI runs](https://github.com/ppsudipta/ppsudipta.github.io/actions/workflows/release-reliability-tests.yml) |
+| [SentinelOps — AIOps incident intelligence](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/08-sentinelops) | Multivariate anomaly detection, dependency-aware incident ranking and human-approved Kubernetes remediation; synthetic evaluation and local reference implementation. [Portfolio](https://ppsudipta.github.io/#projects) |
 | [AIOps incident triage](https://github.com/ppsudipta/ppsudipta.github.io/tree/main/projects/05-aiops-incident-triage) | Offline log classification, ranked evidence, input bounds and human-reviewed checks. Optional AWS Lambda/Bedrock configuration; no cloud deployment or paid inference claimed. [Try the browser demo](https://ppsudipta.github.io/#aiops-lab) |
 | [Local DevSecOps platform — implementation and review](https://github.com/ppsudipta/ppsudipta.github.io/pull/19) | Python service, versioned ML artifact, evaluation gate, container and Kubernetes configurations, GitOps and Prometheus/Grafana. Review includes CI security findings; it is not a production deployment. |
 
@@ -33,8 +34,8 @@ These are reproducible synthetic lab results, not production availability or per
 
 | Repository | Engineering focus |
 | --- | --- |
-| [aws-vpc-terraform-demo](https://github.com/ppsudipta/aws-vpc-terraform-demo) | VPC, subnet segmentation, routing and Terraform validation |
-| [k8s-workload-resilience-demo](https://github.com/ppsudipta/k8s-workload-resilience-demo) | Deployment rollouts, probes, resource requests and autoscaling |
+| [aws-network-foundation-terraform](https://github.com/ppsudipta/aws-network-foundation-terraform) | VPC, subnet segmentation, routing and Terraform validation |
+| [kubernetes-workload-resilience](https://github.com/ppsudipta/kubernetes-workload-resilience) | Deployment rollouts, probes, resource requests and autoscaling |
 | [ansible-linux-baseline](https://github.com/ppsudipta/ansible-linux-baseline) | Idempotent Linux configuration and Bash health checks |
 | [docker-laravel-mysql-cicd](https://github.com/ppsudipta/docker-laravel-mysql-cicd) | Multi-service runtime, health-aware startup and CI validation |
 | [mysql-backup-triage-toolkit](https://github.com/ppsudipta/mysql-backup-triage-toolkit) | Retention-managed backups and database incident diagnosis |
@@ -50,6 +51,12 @@ Infrastructure and CI/CD responsibilities for Tixstock and TX Trade: AWS VPC, EC
 Laravel REST APIs and payment workflows for ZAPP Wallet, Pay4U and UPayMe, with MySQL design, AWS infrastructure and release automation responsibilities.
 
 Earlier backend engineering work includes API integrations, application delivery and relational data design. See the [career timeline](https://ppsudipta.github.io/#experience) for the full history.
+
+## Engineering articles
+
+- [Release gates and safe rollback](https://ppsudipta.github.io/notes/release-gates.html)
+- [Observability before rollback](https://ppsudipta.github.io/notes/observe-before-rollback.html)
+- [ML release contracts](https://ppsudipta.github.io/notes/ml-release-contract.html)
 
 ## Technical toolchain
 
