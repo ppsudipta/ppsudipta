@@ -35,8 +35,8 @@ These are reproducible synthetic lab results, not production availability or per
 
 | Repository | Engineering focus |
 | --- | --- |
-| [aws-network-foundation-terraform](https://github.com/ppsudipta/aws-network-foundation-terraform) | VPC, subnet segmentation, routing and Terraform validation |
-| [kubernetes-workload-resilience](https://github.com/ppsudipta/kubernetes-workload-resilience) | Deployment rollouts, probes, resource requests and autoscaling |
+| [aws-network-foundation-terraform](https://github.com/ppsudipta/aws-network-foundation-terraform) | Multi-AZ VPC, subnet segmentation, restricted ingress, routing and Terraform validation |
+| [kubernetes-workload-resilience](https://github.com/ppsudipta/kubernetes-workload-resilience) | Deployment rollouts, probes, resource requests, non-root workloads, disruption budget and autoscaling |
 | [ansible-linux-baseline](https://github.com/ppsudipta/ansible-linux-baseline) | Idempotent Linux configuration and Bash health checks |
 | [docker-laravel-mysql-cicd](https://github.com/ppsudipta/docker-laravel-mysql-cicd) | Multi-service runtime, health-aware startup and CI validation |
 | [mysql-backup-triage-toolkit](https://github.com/ppsudipta/mysql-backup-triage-toolkit) | Retention-managed backups and database incident diagnosis |
