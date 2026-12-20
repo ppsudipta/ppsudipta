@@ -4,7 +4,7 @@
 
 I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
 
-[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Contact](https://ppsudipta.github.io/#contact)
+[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-dark.png">
