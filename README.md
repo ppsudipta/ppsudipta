@@ -4,7 +4,7 @@
 
 I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
 
-[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
+[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Credly](https://www.credly.com/users/ppsudipta) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-dark.png">
@@ -52,6 +52,24 @@ Infrastructure and CI/CD responsibilities for Tixstock and TX Trade: AWS VPC, EC
 Laravel REST APIs and payment workflows for ZAPP Wallet, Pay4U and UPayMe, with MySQL design, AWS infrastructure and release automation responsibilities.
 
 Earlier backend engineering work includes API integrations, application delivery and relational data design. See the [career timeline](https://ppsudipta.github.io/#experience) for the full history.
+
+## Certifications & verified digital credentials
+
+[View on Credly](https://www.credly.com/users/ppsudipta) · [Portfolio credentials](https://ppsudipta.github.io/credentials.html)
+
+Public, accepted badges are synchronized daily. Training and skill badges are identified separately from professional certifications.
+
+<!-- CREDLY:START -->
+<table>
+<thead><tr><th>Badge</th><th>Credential</th><th>Issuer</th><th>Issued</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.credly.com/badges/3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6/public_url"><img src="https://images.credly.com/images/2cbe3a92-3a2b-45df-aeab-be58097fdf5f/blob" width="64" height="64" alt="Create Your First Gemini Application"></a></td><td><a href="https://www.credly.com/badges/3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6/public_url">Create Your First Gemini Application</a><br><sub>Skill / validation badge</sub></td><td>Google Cloud</td><td>2026-12-21</td></tr>
+<tr><td><a href="https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url"><img src="https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob" width="64" height="64" alt="AWS Educate Introduction to Generative AI - Training Badge"></a></td><td><a href="https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url">AWS Educate Introduction to Generative AI - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-11-07</td></tr>
+<tr><td><a href="https://www.credly.com/badges/28578973-0fbb-4b0a-8abc-7fe6a0ddb91c/public_url"><img src="https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob" width="64" height="64" alt="AWS Educate Machine Learning Foundations - Training Badge"></a></td><td><a href="https://www.credly.com/badges/28578973-0fbb-4b0a-8abc-7fe6a0ddb91c/public_url">AWS Educate Machine Learning Foundations - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-11-07</td></tr>
+<tr><td><a href="https://www.credly.com/badges/954e1884-304a-4920-86a9-becf27f0bd5d/public_url"><img src="https://images.credly.com/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob" width="64" height="64" alt="AWS Educate Introduction to Cloud 101 - Training Badge"></a></td><td><a href="https://www.credly.com/badges/954e1884-304a-4920-86a9-becf27f0bd5d/public_url">AWS Educate Introduction to Cloud 101 - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-10-31</td></tr>
+</tbody>
+</table>
+<!-- CREDLY:END -->
 
 ## Engineering articles
 

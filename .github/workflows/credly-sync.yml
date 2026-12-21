@@ -1,0 +1,52 @@
+name: Synchronize public Credly credentials
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/sync_credly.py', 'tests/test_sync_credly.py', '.github/workflows/credly-sync.yml']
+  pull_request:
+    paths: ['scripts/sync_credly.py', 'tests/test_sync_credly.py', '.github/workflows/credly-sync.yml']
+permissions:
+  contents: read
+concurrency:
+  group: credly-sync-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+  synchronize:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate feed and update generated files
+        run: python scripts/sync_credly.py
+      - name: Commit only when credentials change
+        run: |
+          git add -- credly/badges.json README.md
+          if git diff --cached --quiet; then
+            echo "Credentials unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: synchronize public Credly credentials"
+            git push origin HEAD:main
+          fi
