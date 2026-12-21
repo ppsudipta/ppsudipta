@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "https://www.credly.com/users/ppsudipta",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-21",
   "badges": [
     {
       "id": "3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6",
@@ -15,17 +15,6 @@
       "verification_url": "https://www.credly.com/badges/3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6/public_url"
     },
     {
-      "id": "ad8a1074-f00b-436e-9c48-845b5af4e26e",
-      "name": "AWS Educate Introduction to Generative AI - Training Badge",
-      "issuer": "Amazon Web Services Training and Certification",
-      "issued_at": "2026-11-07",
-      "expires_at": null,
-      "category": "Learning",
-      "level": null,
-      "image_url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob",
-      "verification_url": "https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url"
-    },
-    {
       "id": "28578973-0fbb-4b0a-8abc-7fe6a0ddb91c",
       "name": "AWS Educate Machine Learning Foundations - Training Badge",
       "issuer": "Amazon Web Services Training and Certification",
@@ -35,6 +24,17 @@
       "level": null,
       "image_url": "https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob",
       "verification_url": "https://www.credly.com/badges/28578973-0fbb-4b0a-8abc-7fe6a0ddb91c/public_url"
+    },
+    {
+      "id": "ad8a1074-f00b-436e-9c48-845b5af4e26e",
+      "name": "AWS Educate Introduction to Generative AI - Training Badge",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issued_at": "2026-11-07",
+      "expires_at": null,
+      "category": "Learning",
+      "level": null,
+      "image_url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob",
+      "verification_url": "https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url"
     },
     {
       "id": "954e1884-304a-4920-86a9-becf27f0bd5d",
