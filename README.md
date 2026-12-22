@@ -2,7 +2,7 @@
 
 **Senior DevOps Engineer · Platform Engineering · Cloud Infrastructure · Reliability & AIOps**
 
-I bring 9+ years in IT across backend engineering, AWS infrastructure and CI/CD. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
+I bring 9+ years in IT, including six years at i-Serve Malaysia where I combined backend engineering with AWS infrastructure, Linux, Docker, Kubernetes and Git-based release delivery, followed by DevOps ownership at Tixstock. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
 
 [Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Credly](https://www.credly.com/users/ppsudipta) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
 
@@ -49,7 +49,7 @@ These repositories are independent technical labs. They complement, rather than 
 Infrastructure and CI/CD responsibilities for Tixstock and TX Trade: AWS VPC, EC2, RDS and IAM, Terraform, Ansible/Bash, Docker and GitLab CI/CD.
 
 **i-Serve Malaysia — Senior PHP Developer (2019–2025)**  
-Laravel REST APIs and payment workflows for ZAPP Wallet, Pay4U and UPayMe, with MySQL design, AWS infrastructure and release automation responsibilities.
+Expanded from backend engineering into AWS infrastructure and DevOps ownership for ZAPP Wallet, Pay4U and UPayMe: production Linux operations, Docker and Kubernetes delivery, Git/GitLab release automation, cross-layer production troubleshooting, MySQL performance and mentoring a 5–6 engineer backend team.
 
 Earlier backend engineering work includes API integrations, application delivery and relational data design. See the [career timeline](https://ppsudipta.github.io/#experience) for the full history.
 
@@ -83,7 +83,8 @@ Public, accepted badges are synchronized daily. Training and skill badges are id
 | --- | --- |
 | Cloud & infrastructure | AWS, Linux, networking, Terraform, Ansible, Bash |
 | Delivery | Docker, Git, GitLab CI/CD, GitHub Actions |
-| Platform & reliability labs | Kubernetes, rollout and recovery checks, SRE, Prometheus/Grafana configuration, GitOps |
+| Professional container delivery | Docker, Kubernetes, Git/GitLab, release automation |
+| Platform & reliability labs | EKS architecture, Kubernetes rollout and recovery checks, SRE, Prometheus/Grafana configuration, GitOps |
 | AI infrastructure labs | Python, AIOps log triage, model versioning and evaluation, LLMOps advisory contracts, optional Bedrock/Lambda design |
 | Application engineering | PHP, Laravel, REST APIs, MySQL, database performance |
 
