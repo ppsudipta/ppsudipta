@@ -7,15 +7,15 @@ I bring 9+ years in IT, including six years at i-Serve Malaysia where I combined
 [Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Credly](https://www.credly.com/users/ppsudipta) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-light.png">
-  <img src="https://raw.githubusercontent.com/ppsudipta/ppsudipta/main/assets/engineering-dark.png" alt="Engineering lifecycle: provision with AWS and Terraform, deliver with Docker and CI/CD, observe metrics and logs, recover with SRE and advisory AIOps.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+  <img src="https://githubusercontent.com" alt="Engineering lifecycle: provision with AWS and Terraform, deliver with Docker and CI/CD, observe metrics and logs, recover with SRE and advisory AIOps.">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-  <img src="https://githubusercontent.com" alt="GitHub contribution grid snake animation">
+  <source media="(prefers-color-scheme: dark)" srcset="../output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../output/github-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="../output/github-snake-dark.svg" />
 </picture>
 
 
