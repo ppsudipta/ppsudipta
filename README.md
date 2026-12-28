@@ -2,7 +2,7 @@
 
 **DevOps engineer · AWS · Kubernetes · AIOps**
 
-I started out writing payment APIs in PHP. Now I build tools that catch bad releases and help people figure out what broke. I still enjoy chasing a slow MySQL query.
+I build tools that catch bad releases and help teams figure out what broke. My backend specialty is **PHP, Laravel and MySQL**. I’ve built payment APIs, designed database schemas and tuned slow queries.
 
 [**Discuss a DevOps project**](mailto:sudipta.patra2@gmail.com?subject=DevOps%20project%20enquiry) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Portfolio](https://ppsudipta.github.io/)
 
