@@ -2,7 +2,9 @@
 
 **DevOps engineer · AWS · Kubernetes · AIOps**
 
-I build tools that catch bad releases and help teams figure out what broke. My backend specialty is **PHP, Laravel and MySQL**. I’ve built payment APIs, designed database schemas and tuned slow queries.
+I’m the **creator and maintainer of [HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate)**, an open-source CI/CD tool that catches broken API responses and slow requests before deployment.
+
+My backend specialty is **PHP, Laravel and MySQL**. I’ve built payment APIs, designed database schemas and tuned slow queries.
 
 [**Discuss a DevOps project**](mailto:sudipta.patra2@gmail.com?subject=DevOps%20project%20enquiry) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Portfolio](https://ppsudipta.github.io/)
 
