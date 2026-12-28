@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-labelledby="title desc">
+  <title id="title">Application and platform</title>
+  <desc id="desc">PHP, Laravel, and MySQL on one side. Linux, AWS, Terraform, Ansible, Docker, and GitLab CI/CD on the other.</desc>
+  <rect width="960" height="132" fill="#101214"/>
+  <line x1="480" y1="28" x2="480" y2="104" stroke="#2c3136" stroke-width="1"/>
+  <text x="48" y="46" fill="#a39886" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.4">APPLICATION</text>
+  <text x="48" y="78" fill="#f2efe9" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">PHP, Laravel, MySQL</text>
+  <text x="48" y="104" fill="#9aa1a9" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">REST, payments, schema, query performance</text>
+  <text x="512" y="46" fill="#a39886" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.4">PLATFORM</text>
+  <text x="512" y="78" fill="#f2efe9" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Linux, AWS, delivery</text>
+  <text x="512" y="104" fill="#9aa1a9" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Terraform, Ansible, Docker, GitLab CI/CD</text>
+</svg>

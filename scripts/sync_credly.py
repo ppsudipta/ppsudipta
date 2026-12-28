@@ -158,10 +158,13 @@ def main():
     current = previous if previous.get("badges") == badges else {
         "version": 1, "profile": PROFILE, "updated_at": date.today().isoformat(), "badges": badges}
     original = README.read_text(encoding="utf-8")
-    rendered = replace_region(original, badges)
-    # Only after a complete successful fetch and render do we write either file.
+    publishes = original.count(START) == 1 and original.count(END) == 1 and original.index(START) < original.index(END)
+    rendered = replace_region(original, badges) if publishes else None
+    # Only after a complete successful fetch do we write. The profile README
+    # publishes credentials only when it still carries the marker region.
     JSON_PATH.write_text(json.dumps(current, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    README.write_text(rendered, encoding="utf-8")
+    if rendered is not None:
+        README.write_text(rendered, encoding="utf-8")
     print(f"Validated {len(badges)} public accepted badge(s).")
 
 

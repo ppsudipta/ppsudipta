@@ -1,102 +1,100 @@
 # Sudipta Patra
 
-**Senior DevOps Engineer · Platform Engineering · Cloud Infrastructure · Reliability & AIOps**
+**DevOps Engineer**
 
-I bring 9+ years in IT, including six years at i-Serve Malaysia where I combined backend engineering with AWS infrastructure, Linux, Docker, Kubernetes and Git-based release delivery, followed by DevOps ownership at Tixstock. My focus is making application delivery repeatable, infrastructure reviewable and incidents easier to diagnose — from Linux and the network to the service and database.
+Linux, AWS, Terraform, Ansible, Docker, GitLab CI/CD  
+PHP, Laravel, MySQL
 
-[Download CV (PDF)](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf) · [Engineering portfolio](https://ppsudipta.github.io/) · [Interactive labs](https://ppsudipta.github.io/#projects) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Credly](https://www.credly.com/users/ppsudipta) · [Contact](https://ppsudipta.github.io/#contact) · [ppsudipta@gmail.com](mailto:ppsudipta@gmail.com)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/engineering-light.png" />
-  <img src="./assets/engineering-dark.png" alt="Engineering lifecycle: provision with AWS and Terraform, deliver with Docker and CI/CD, observe metrics and logs, recover with SRE and advisory AIOps." />
-</picture>
+[sudipta.patra2@gmail.com](mailto:sudipta.patra2@gmail.com) · +91 96810 20205 · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Portfolio](https://ppsudipta.github.io/) · [CV](https://ppsudipta.github.io/assets/Sudipta_Patra_DevOps_Engineer_CV.pdf)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: darker)" srcset="../output/github-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="../output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/path-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/path-light.svg" />
+  <img src="./assets/path-light.svg" alt="Two halves of the same work: PHP, Laravel, and MySQL; and Linux, AWS, Terraform, Ansible, Docker, and GitLab CI/CD." />
 </picture>
 
+## The work
 
+I spent years inside the application before the infrastructure had my name on it. The products were PHP. The framework became Laravel. The data was MySQL: schemas, payment flows, and queries that had to stay fast when the wallet or the loan book was busy. That is still the way I read a production fault. A slow host, a bad release, and a tired query arrive as one incident.
 
-## Start here
+At i-Serve Malaysia, from June 2019 to May 2025, that application work was the job and then it grew. I architected high-volume REST APIs for fintech products and digital wallets, including the payment flows and the MySQL underneath them. I mentored a backend group of five or six through code review and shared API standards. In the same years I took ownership of the AWS infrastructure and moved delivery off manual deployment onto a repeatable pipeline. The people who had written the API were now also responsible for the machine it ran on.
 
-| Engineering case | What you can inspect |
-| --- | --- |
-| [HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate) | Block a build on response errors, missing JSON keys or excessive p95 latency. [Install from PyPI](https://pypi.org/project/http-release-gate/) · [Calculate a policy](https://ppsudipta.github.io/notes/release-gates.html#release-budget) · [CI evidence](https://github.com/ppsudipta/HTTP-Release-Gate/actions/runs/52066623622) |
-| [SentinelOps — AIOps incident intelligence](https://github.com/ppsudipta/sentinelops) | Multivariate anomaly detection, dependency-aware incident ranking and human-approved Kubernetes remediation; synthetic evaluation and local reference implementation. [Portfolio](https://ppsudipta.github.io/#projects) · [![CI](https://github.com/ppsudipta/sentinelops/actions/workflows/sentinelops.yml/badge.svg?branch=main)](https://github.com/ppsudipta/sentinelops/actions/workflows/sentinelops.yml) |
-| [Amazon EKS delivery platform](https://github.com/ppsudipta/aws-eks-platform) | Private endpoint policy, independent blue and green deployments, and reversible traffic switching. [Mocked AWS and local Kubernetes checks](https://github.com/ppsudipta/aws-eks-platform/actions/workflows/verify.yml) · [![CI](https://github.com/ppsudipta/aws-eks-platform/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ppsudipta/aws-eks-platform/actions/workflows/verify.yml) |
-| [Platform engineering](https://github.com/ppsudipta/platform-engineering) | Two ready replicas on kind. A separate Compose test injected 33 HTTP failures in 100 requests, followed by 80 successful requests. [Dashboard](https://github.com/ppsudipta/platform-engineering/releases/download/v0.1.0/grafana.png) · [Rollout](https://github.com/ppsudipta/platform-engineering/releases/download/v0.1.0/kubernetes.png) · [Runtime evidence](https://ppsudipta.github.io/#runtime-evidence) · [![CI](https://github.com/ppsudipta/platform-engineering/actions/workflows/platform-lab.yml/badge.svg?branch=main)](https://github.com/ppsudipta/platform-engineering/actions/workflows/platform-lab.yml) |
-| [AIOps incident triage](https://github.com/ppsudipta/aiops-incident-triage) | Offline log classification, ranked evidence, input bounds and human-reviewed checks. Optional AWS Lambda/Bedrock configuration; no cloud deployment or paid inference claimed. [Try the browser demo](https://ppsudipta.github.io/#aiops-lab) · [![CI](https://github.com/ppsudipta/aiops-incident-triage/actions/workflows/aiops-lab-tests.yml/badge.svg?branch=main)](https://github.com/ppsudipta/aiops-incident-triage/actions/workflows/aiops-lab-tests.yml) |
+WL Digital is the present tense. The company is part of Tixstock. Since January 2026 I have owned the cloud and the CI/CD path for Tixstock and TX Trade, both Laravel platforms for the live-event business. Terraform provisions the VPC, EC2, RDS, and IAM. Ansible and Bash keep the production Linux hosts consistent. Docker packages the service. GitLab CI/CD runs the tests and the deployment. When something breaks I follow it across the host, the pipeline, and the application, and the MySQL background is what shortens that trace.
 
-**Why check latency if the API returned 200?** In a controlled CI run, all 20 responses contained valid JSON. Two delayed responses pushed p95 over the 250 ms budget. HTTP Release Gate blocked that candidate. [Compare the measured results](https://github.com/ppsudipta/HTTP-Release-Gate/releases/download/v0.4.0/latency.gif) or [add the GitHub Action](https://github.com/ppsudipta/HTTP-Release-Gate#github-actions).
+Before i-Serve I was already shipping that kind of software. At Techexactly I led junior developers and QA from estimation through the weekly Agile release, and I used EC2 and S3 where a client platform had to hold. At Crystal Planet I delivered PHP applications, third-party API integrations, and custom data models, including marketplace features in a team of five to seven.
 
-## Infrastructure and operational foundations
+## PHP, Laravel, MySQL
 
-| Repository | Engineering focus |
-| --- | --- |
-| [aws-network-foundation-terraform](https://github.com/ppsudipta/aws-network-foundation-terraform) | Multi-AZ VPC, subnet segmentation, restricted ingress, routing and Terraform validation · [![CI](https://github.com/ppsudipta/aws-network-foundation-terraform/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ppsudipta/aws-network-foundation-terraform/actions/workflows/validate.yml) |
-| [kubernetes-workload-resilience](https://github.com/ppsudipta/kubernetes-workload-resilience) | Deployment rollouts, probes, resource requests, non-root workloads, disruption budget and autoscaling · [![CI](https://github.com/ppsudipta/kubernetes-workload-resilience/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ppsudipta/kubernetes-workload-resilience/actions/workflows/validate.yml) |
-| [ansible-linux-baseline](https://github.com/ppsudipta/ansible-linux-baseline) | Idempotent Linux configuration and Bash health checks |
-| [docker-laravel-mysql-cicd](https://github.com/ppsudipta/docker-laravel-mysql-cicd) | Multi-service runtime, health-aware startup and CI validation · [![CI](https://github.com/ppsudipta/docker-laravel-mysql-cicd/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ppsudipta/docker-laravel-mysql-cicd/actions/workflows/validate.yml) |
-| [mysql-backup-triage-toolkit](https://github.com/ppsudipta/mysql-backup-triage-toolkit) | Retention-managed backups and database incident diagnosis |
+This is the application half of the work. The platforms below sit on it. The current products are still Laravel, still REST, still MySQL. The older ones are where the payment APIs and the schema discipline came from.
 
-These repositories are independent technical labs. They complement, rather than substitute for, professional production experience.
+### Tixstock
 
-## Professional engineering experience
+WL Digital · Laravel, REST APIs, MySQL · January 2026 – Present  
+[tixstock.com](https://tixstock.com/)
 
-**WL Digital — DevOps Engineer (2026)**  
-Infrastructure and CI/CD responsibilities for Tixstock and TX Trade: AWS VPC, EC2, RDS and IAM, Terraform, Ansible/Bash, Docker and GitLab CI/CD.
+B2B live-events platform. Ticket suppliers connect to marketplaces, travel platforms, loyalty programmes, and super-apps. The product is Laravel and MySQL. I own the delivery around it: Terraform on AWS, Ansible and Bash on Linux, Docker images, and GitLab CI/CD for test and release.
 
-**i-Serve Malaysia — Senior PHP Developer (2019–2025)**  
-Expanded from backend engineering into AWS infrastructure and DevOps ownership for ZAPP Wallet, Pay4U and UPayMe: production Linux operations, Docker and Kubernetes delivery, Git/GitLab release automation, cross-layer production troubleshooting, MySQL performance and mentoring a 5–6 engineer backend team.
+### TX Trade
 
-Earlier backend engineering work includes API integrations, application delivery and relational data design. See the [career timeline](https://ppsudipta.github.io/#experience) for the full history.
+WL Digital · Laravel, REST APIs, MySQL · January 2026 – Present  
+[tx-trade.com](https://tx-trade.com/)
 
-## Certifications & verified digital credentials
+B2B product for travel, hospitality, and concierge partners. They search a live event catalogue and manage quotes. Same Laravel and MySQL application model as Tixstock, and the same release path: Docker images, GitLab CI/CD, Terraform-managed AWS, including RDS.
 
-[View on Credly](https://www.credly.com/users/ppsudipta) · [Portfolio credentials](https://ppsudipta.github.io/credentials.html)
+### ZAPP Wallet
 
-Public, accepted badges are synchronized daily. Training and skill badges are identified separately from professional certifications.
+i-Serve Malaysia · Laravel, REST APIs, MySQL · June 2022 – March 2025
 
-<!-- CREDLY:START -->
-<table>
-<thead><tr><th>Badge</th><th>Credential</th><th>Issuer</th><th>Issued</th></tr></thead>
-<tbody>
-<tr><td><a href="https://www.credly.com/badges/3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6/public_url"><img src="https://images.credly.com/images/2cbe3a92-3a2b-45df-aeab-be58097fdf5f/blob" width="64" height="64" alt="Create Your First Gemini Application"></a></td><td><a href="https://www.credly.com/badges/3e2bf0f1-8101-4d73-a32d-ffc5f3c1aaf6/public_url">Create Your First Gemini Application</a><br><sub>Skill / validation badge</sub></td><td>Google Cloud</td><td>2026-12-21</td></tr>
-<tr><td><a href="https://www.credly.com/badges/28578973-0fbb-4b0a-8abc-7fe6a0ddb91c/public_url"><img src="https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob" width="64" height="64" alt="AWS Educate Machine Learning Foundations - Training Badge"></a></td><td><a href="https://www.credly.com/badges/28578973-0fbb-4b0a-8abc-7fe6a0ddb91c/public_url">AWS Educate Machine Learning Foundations - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-11-07</td></tr>
-<tr><td><a href="https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url"><img src="https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob" width="64" height="64" alt="AWS Educate Introduction to Generative AI - Training Badge"></a></td><td><a href="https://www.credly.com/badges/ad8a1074-f00b-436e-9c48-845b5af4e26e/public_url">AWS Educate Introduction to Generative AI - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-11-07</td></tr>
-<tr><td><a href="https://www.credly.com/badges/954e1884-304a-4920-86a9-becf27f0bd5d/public_url"><img src="https://images.credly.com/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob" width="64" height="64" alt="AWS Educate Introduction to Cloud 101 - Training Badge"></a></td><td><a href="https://www.credly.com/badges/954e1884-304a-4920-86a9-becf27f0bd5d/public_url">AWS Educate Introduction to Cloud 101 - Training Badge</a><br><sub>Training / learning badge</sub></td><td>Amazon Web Services Training and Certification</td><td>2026-10-31</td></tr>
-</tbody>
-</table>
-<!-- CREDLY:END -->
+E-wallet APIs: transactions, vouchers, promotions, deals, and rewards. I owned the MySQL design and the query performance. The backend group was five or six people, inside a cross-functional team of thirty to thirty-five.
 
-## Engineering articles
+### Pay4U
 
-- [Release gates and safe rollback](https://ppsudipta.github.io/notes/release-gates.html)
-- [Observability before rollback](https://ppsudipta.github.io/notes/observe-before-rollback.html)
-- [ML release contracts](https://ppsudipta.github.io/notes/ml-release-contract.html)
+i-Serve Malaysia · Laravel, payment APIs, MySQL · June 2019 – September 2023
 
-## Technical toolchain
+Payment APIs for six loan categories, plus alternative payment methods. I designed those APIs in a backend team of two or three. The data model and the payment workflow were the product.
 
-| Domain | Technologies and practices |
-| --- | --- |
-| Cloud & infrastructure | AWS, Linux, networking, Terraform, Ansible, Bash |
-| Delivery | Docker, Git, GitLab CI/CD, GitHub Actions |
-| Professional container delivery | Docker, Kubernetes, Git/GitLab, release automation |
-| Platform & reliability labs | EKS architecture, Kubernetes rollout and recovery checks, SRE, Prometheus/Grafana configuration, GitOps |
-| AI infrastructure labs | Python, AIOps log triage, model versioning and evaluation, LLMOps advisory contracts, optional Bedrock/Lambda design |
-| Application engineering | PHP, Laravel, REST APIs, MySQL, database performance |
+### UPayMe
 
-## Additional work
+i-Serve Malaysia · Laravel, payment APIs, MySQL, AWS · November 2020 – October 2021
 
-- [EMI processing system](https://github.com/ppsudipta/emi) — Laravel technical assignment demonstrating repository/service separation and payment schedule calculation.
-- [Role-based content approval](https://github.com/ppsudipta/role-based-content-approval) — REST APIs, policy-based authorization and activity logging.
-- [DevOps practice journal](https://github.com/ppsudipta/Nov2026_164_Pathnex) — ongoing hands-on exercises in Terraform, Kubernetes, Ansible, shell scripting and CI/CD.
+Mobile payment application. I led the payment API work: several online payment modes, and the workflows that moved money through them, in a team of four or five. AWS was already part of this one.
 
-## Let's discuss engineering work
+### Earlier PHP delivery
 
-Open to Senior DevOps, Platform Engineering and Site Reliability Engineering opportunities. I am particularly interested in teams where application delivery, infrastructure automation and reliability are closely connected.
+Techexactly, December 2017 – May 2019. Senior PHP work, a team of junior developers and QA, weekly releases, and AWS (EC2, S3) under the client platforms.
 
-[Portfolio and contact](https://ppsudipta.github.io/#contact) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/)
+Crystal Planet Solutions, May 2016 – November 2017. PHP web applications, third-party API integrations, custom data models, and marketplace transactions.
+
+The application tools I still use are PHP, Laravel, REST, webhooks, JWT, API security, MySQL, and payment gateways. Git is how the change is reviewed: branches, merge requests, and code review. I have also managed and mentored engineers, and I have carried production support for the systems above.
+
+## The platform
+
+This is what I operate now for Tixstock and TX Trade, and what I had already taken on at i-Serve when releases stopped being manual.
+
+Production Linux is administered directly. Bash, services, logs, permissions, and configuration stay consistent because Ansible is the way a change lands on more than one host. When a box is wrong, the troubleshooting starts there.
+
+AWS is the estate. VPC, EC2, RDS, IAM, S3, Elastic Load Balancing, ECR, and CloudWatch. Terraform is how those accounts are provisioned, so the network, the instances, the database, and the roles can be read and reviewed.
+
+Delivery is Docker and GitLab CI/CD. The image is the unit. The pipeline tests it and deploys it. Kubernetes is part of the container practice alongside Docker. GitLab is where the release is automated.
+
+The point of keeping the application and the platform in one pair of hands is diagnosis. A failed deploy, a host that cannot serve, and a MySQL query that folded under load are investigated as one system.
+
+## Roles
+
+**DevOps Engineer, WL Digital (Tixstock)**  
+January 2026 – Present. Cloud infrastructure and CI/CD for Tixstock and TX Trade.
+
+**Senior PHP Developer, i-Serve Malaysia**  
+June 2019 – May 2025. Fintech and wallet APIs, MySQL, AWS, and the move to repeatable releases. Backend group of 5–6.
+
+**Senior PHP Developer, Techexactly (Navkiran Infotech)**  
+December 2017 – May 2019. Delivery lead for junior developers and QA, weekly Agile releases, AWS EC2 and S3.
+
+**Software Developer, Crystal Planet Solutions**  
+May 2016 – November 2017. PHP applications, integrations, and marketplace features.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake.svg" />
+  <img alt="Contribution graph, drawn as a snake" src="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake.svg" />
+</picture>

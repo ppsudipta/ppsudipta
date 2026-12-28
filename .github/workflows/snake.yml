@@ -1,17 +1,8 @@
 name: Generate Contribution Snake
 
 on:
-  # Run automatically every 12 hours
-  schedule:
-    - cron: "0 */12 * * *"
-
-  # Allow manual triggering from the Actions tab
+  # Manual only. The drawing stays on the profile; it does not commit on a schedule.
   workflow_dispatch:
-
-  # Run on push to main
-  push:
-    branches:
-      - main
 
 jobs:
   generate:
