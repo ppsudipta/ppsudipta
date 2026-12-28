@@ -1,45 +1,73 @@
 ## Hey, I’m Sudipta 👋
 
-I used to write payment APIs in PHP. These days I build the pipelines that decide whether an API gets to ship. I still like a good MySQL mystery.
+**DevOps engineer · AWS · Kubernetes · AIOps**
 
-I work with AWS, Terraform and Kubernetes. Here on GitHub, I’m building [HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate) and experimenting with [incident investigation in SentinelOps](https://github.com/ppsudipta/sentinelops).
+I started out writing payment APIs in PHP. Now I build tools that catch bad releases and help people figure out what broke. I still enjoy chasing a slow MySQL query.
 
-### Would you ship it? 🚦
+[**Discuss a DevOps project**](mailto:sudipta.patra2@gmail.com?subject=DevOps%20project%20enquiry) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Portfolio](https://ppsudipta.github.io/)
 
-Your checkout API just passed its health check. Then your CI runner asks for an order.
+### 🚦 You’re on call. Would you ship it?
 
-```http
-HTTP/1.1 200 OK
-Content-Type: text/html
+Two builds of a sample API. All 40 requests returned `200 OK`. Your team’s p95 latency limit is **250 ms**.
 
-<title>Sign in</title>
-```
+| CI check | Build A | Build B |
+| :--- | ---: | ---: |
+| Successful responses | 20/20 | 20/20 |
+| p95 latency | 0.54 ms | 400.64 ms |
+
+Pick a move to see what happens.
 
 <details>
-<summary><strong>Ship it or block it? Reveal the verdict</strong></summary>
+<summary><strong>🟢 Ship both builds</strong></summary>
 
-**Block it.** We asked for an order and got a login page. The server answered, but the checkout client is still waiting for JSON.
+Every request succeeded, but Build B missed the speed target by **150.64 ms**. A status check alone would let it through.
 
-Try both cases locally with Python 3.10+ and pipx. Each demo starts its own service.
-
-```sh
-pipx install http-release-gate
-http-release-gate --demo healthy --format text
-http-release-gate --demo login --format text
-```
-
-The second command exits with code `1` on purpose. [See the GitHub Actions example](https://github.com/ppsudipta/HTTP-Release-Gate/blob/main/examples/github-actions.yml).
+Which build met both conditions?
 
 </details>
 
-**What’s the strangest thing you’ve seen return a 200?** [Share a minimal example](https://github.com/ppsudipta/HTTP-Release-Gate/issues/new) with fake data. It might become the next test case.
+<details>
+<summary><strong>🟡 Ship A and hold B</strong></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake.svg" />
-  <img width="100%" alt="Contribution graph, drawn as a snake" src="https://raw.githubusercontent.com/ppsudipta/ppsudipta/output/github-snake.svg" />
-</picture>
+**That’s the call.** A passed both checks. B crossed the latency limit, so the pipeline should stop it before deployment.
 
-<sub>My only deployment that eats its own history. 🐍</sub>
+These numbers come from a [real CI demo](https://github.com/ppsudipta/HTTP-Release-Gate/blob/main/docs/latency.png). [Watch the check run](https://github.com/ppsudipta/HTTP-Release-Gate/releases/download/v0.7.0/latency.gif) or [try it in GitHub Actions](https://github.com/ppsudipta/HTTP-Release-Gate/blob/main/examples/github-actions.yml).
 
-[Open issues](https://github.com/ppsudipta/HTTP-Release-Gate/issues) · [Portfolio](https://ppsudipta.github.io/) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Email](mailto:sudipta.patra2@gmail.com)
+</details>
+
+<details>
+<summary><strong>🔴 Restart the Kubernetes pods</strong></summary>
+
+We only have CI results. There’s no evidence that a running pod is unhealthy. I’d hold B, repeat the test under the same load and compare traces before touching the cluster.
+
+That’s a design choice in [SentinelOps](https://github.com/ppsudipta/sentinelops) too. The model ranks possible causes. A human approves any restart.
+
+</details>
+
+### What I’m building
+
+- **[HTTP Release Gate](https://github.com/ppsudipta/HTTP-Release-Gate)** checks latency, error rates and JSON responses. It can catch a login page masquerading as a JSON response with `200 OK`.
+- **[SentinelOps](https://github.com/ppsudipta/sentinelops)** uses Isolation Forest to flag unusual Prometheus metrics, then follows service dependencies to suggest where to investigate first.
+- **[EKS delivery platform](https://github.com/ppsudipta/aws-eks-platform)** lets you preview a release, switch traffic and roll back. The automated tests exercise the switch on a local Kubernetes cluster.
+
+<details>
+<summary><strong>🧰 Explore my stack</strong> · Infrastructure, delivery, observability, AI and backend</summary>
+
+| Area | Tools I use or explore in labs |
+| --- | --- |
+| [AWS infrastructure](https://github.com/ppsudipta/terraform-aws-multi-az-vpc) | Terraform, VPC, EC2, IAM, S3, RDS, ELB, ECR, EKS, Lambda |
+| [Systems and automation](https://github.com/ppsudipta/ansible-linux-baseline) | Linux, Bash, Ansible, Python, Git |
+| [Containers and GitOps](https://github.com/ppsudipta/kubernetes-workload-resilience) | Docker, Compose, Kubernetes, Helm, Kustomize, Argo CD, kind, Nginx |
+| [CI/CD and security](https://github.com/ppsudipta/HTTP-Release-Gate/blob/main/examples/README.md) | GitLab CI/CD, GitHub Actions, Jenkins, Trivy, pytest |
+| [Observability](https://github.com/ppsudipta/platform-engineering) | Prometheus, Grafana, CloudWatch, alerting and fault injection |
+| [AI and incident triage](https://github.com/ppsudipta/aiops-incident-triage) | Python, Isolation Forest, log classification, optional Amazon Bedrock summaries |
+| [Application development](https://github.com/ppsudipta/docker-laravel-mysql-cicd) | PHP, Laravel, MySQL, REST APIs, webhooks, JWT |
+| Other tools I’m exploring | Google Cloud, Ollama, Qwen, Playwright |
+
+</details>
+
+### Let’s work together
+
+**Have a flaky pipeline, an AWS networking problem or a Kubernetes rollout that keeps failing?** [Email me](mailto:sudipta.patra2@gmail.com?subject=DevOps%20project%20enquiry) with your stack, the problem and your target outcome.
+
+**Want to contribute?** [Pick an open issue](https://github.com/ppsudipta/HTTP-Release-Gate/issues) or [share a surprising HTTP 200](https://github.com/ppsudipta/HTTP-Release-Gate/issues/new?title=Test%20case%3A%20Unexpected%20HTTP%20200). A tiny example with fake data could become our next regression test.
