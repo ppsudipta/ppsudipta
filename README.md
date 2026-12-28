@@ -6,6 +6,11 @@ I started out writing payment APIs in PHP. Now I build tools that catch bad rele
 
 [**Discuss a DevOps project**](mailto:sudipta.patra2@gmail.com?subject=DevOps%20project%20enquiry) · [LinkedIn](https://www.linkedin.com/in/ppsudipta/) · [Portfolio](https://ppsudipta.github.io/)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/release-recovery-dark.svg">
+  <img width="100%" src="./assets/release-recovery-light.svg" alt="Release and recovery simulation. A Git push triggers CI, Docker image publication and a Kubernetes rollout. Prometheus flags a failed pod. SentinelOps proposes a restart, an operator approves it, and all three pods become ready.">
+</picture>
+
 ### 🚦 You’re on call. Would you ship it?
 
 Two builds of a sample API. All 40 requests returned `200 OK`. Your team’s p95 latency limit is **250 ms**.
